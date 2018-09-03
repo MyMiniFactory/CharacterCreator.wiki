@@ -35,3 +35,5 @@ Inside the `/src` folder we can find:
 Inside the `/public` folder we can find:
 * `index.html` is the target of the react 
 * `css/` folder as a few css files but most of the css is writting in react 
+* `models/` is the folder where all the glb files are statically hosted for the moment
+* `img/` is the folder with all the images for the vignettes and the categories
