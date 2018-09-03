@@ -37,3 +37,4 @@ Inside the `/public` folder we can find:
 * `css/` folder as a few css files but most of the css is writting in react 
 * `models/` is the folder where all the glb files are statically hosted for the moment
 * `img/` is the folder with all the images for the vignettes and the categories
+* `js/` is the folder where all the js files are, the most important one is `skeleton.js` the script where threejs is instanciated and where the meshes are placed using the bones in the GLB file.
