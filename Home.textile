@@ -1,9 +1,9 @@
 *Introduction*
 [[Presentation of the project]]
 [[Choice of glb]]
-[[What does each file do?]]
 
 *Developer Guide*
+[[What does each file do?]]
 [[Three.js]]
 [[React.js]]
 [[How to contribute to three.js]]
