@@ -20,7 +20,7 @@ Inside the `/src` folder we can find:
     "author": "The Author",
     "description": "Small description",
     "rotation": {
-      "x": 0,  //in radians
+      "x": 0,
       "y": 0,
       "z": 0
     },
@@ -29,6 +29,8 @@ Inside the `/src` folder we can find:
     "premium": false
   }
 ```
+
+<hr>
 
 Inside the `/public` folder we can find:
 * `index.html` is the target of the react 
