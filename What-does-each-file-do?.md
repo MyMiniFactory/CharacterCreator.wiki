@@ -1,1 +1,9 @@
-hello
+As I used React to design and implement the UI there is two main folders. The `/src` folder which is where we can find all the files used by react and will be compiled inside the `/public` folder.
+
+Inside the `/src` folder we can find:
+    * `index.js` which is the root of react and will render everything inside the DOM to `<div id='root'></div>`.
+    * `App.js` is the main Component of the customizer and will call all the sub-Components.
+    * `components` is a folder with all the components that I used. The main important components are the following:
+        *  `Category.js` will display the different categories of objects (Heads, Torsos, Arms, Hands, Legs, Foots, Poses and Stands).
+        * `Selector.js` will display the actual library of content in each category.
+        * `Loader.js` is a loader (with the rotating logo), when the 
