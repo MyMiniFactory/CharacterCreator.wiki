@@ -4,12 +4,8 @@
 
 *Developer Guide*
 [[What does each file do?]]
-[[Three.js]]
+[[Threejs]]
 [[React.js]]
-[[How to contribute to three.js]]
-[[An introduction to using Git]]
-[[Dev Branch Examples]]
-[[How to use OpenGL or ANGLE rendering on Windows]]
 
 *Designer Guide*
 
