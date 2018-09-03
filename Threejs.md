@@ -59,8 +59,8 @@ The variable `meshStaticInfo` is a variable which defines the important informat
 
 > It's important at this point to understand the difference between the mesh type and the body part. The body part is the generic body part without the left/right destinction. The mesh type takes into account if it's a left or right mesh. In a nutshell:
 
-> bodyPart : {arm, head, hand, torso, leg, foot}
-> MeshType : {ArmR, ArmL, Head, HandR, HandL, LegR, LegL, FootR, FootL, Torso}
+- bodyPart : {arm, head, hand, torso, leg, foot}
+- MeshType : {ArmR, ArmL, Head, HandR, HandL, LegR, LegL, FootR, FootL, Torso}
 
 The variable childrenList is the list of children for each each mesh
 
