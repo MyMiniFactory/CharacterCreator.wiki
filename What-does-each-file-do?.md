@@ -6,4 +6,10 @@ Inside the `/src` folder we can find:
 * `components` is a folder with all the components that I used. The main important components are the following:
     * `Category.js` will display the different categories of objects (Heads, Torsos, Arms, Hands, Legs, Foots, Poses and Stands).
     * `Selector.js` will display the actual library of content in each category.
-    * `Loader.js` is a loader (with the rotating logo), when the
+    * `PageLoader.js` is a loader (with the rotating logo), when the page loads, similarly `Loader.js` is a loader for the MMF upload, and `PartLoader.js` is a loader for loading each meshfile.
+    * `Buttons.js` is responsable for the buttons on the bottom-left corner.
+    * `Popup.js` is a component used to display all the popup messages.
+
+
+Inside the `/public` folder we can find:
+* `index.html` is the target of the react build 
