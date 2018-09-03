@@ -4,7 +4,7 @@ The `init()` function is the function that is responsible of creating all the th
 
 The variable `meshStaticInfo` is a variable which defines the important information on each mesh type like the parent and child attachements and the body part like so:
 
-```json 
+```js 
   Torso: {
     bodyPart: "torso",
     parentAttachment: undefined,
@@ -58,6 +58,7 @@ The variable `meshStaticInfo` is a variable which defines the important informat
 ```
 
 > It's important at this point to understand the difference between the mesh type and the body part. The body part is the generic body part without the left/right destinction. The mesh type takes into account if it's a left or right mesh. In a nutshell:
+
 > bodyPart : {arm, head, hand, torso, leg, foot}
 > MeshType : {ArmR, ArmL, Head, HandR, HandL, LegR, LegL, FootR, FootL, Torso}
 
