@@ -104,5 +104,23 @@ One of the great things about this function is that if we select a new torso the
 
 <hr>
 
+```js
+function replaceMesh(MeshType, firstLoad, bones, poseData) {
+  group.remove(group.getObjectByName(MeshType));
+  placeMesh(
+    loadedMeshes[MeshType].name,
+    meshStaticInfo[MeshType].bodyPart,
+    MeshType,
+    meshStaticInfo[MeshType].parentAttachment,
+    meshStaticInfo[MeshType].childAttachment,
+    loadedMeshes[MeshType].rotation,
+    firstLoad, 
+    false,
+    bones,
+    poseData
+  );
+}
+```
 
+This `replaceMesh()` function is pretty simple it just delete the mesh and it's bones before placing again the same mesh with `placeMesh()`.
 
