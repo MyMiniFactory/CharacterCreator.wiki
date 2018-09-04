@@ -1,4 +1,4 @@
-` -*+/*Introduction*
+*Introduction*
 [[Presentation of the project]]
 [[Choice of glb]]
 
