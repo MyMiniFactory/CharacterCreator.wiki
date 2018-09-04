@@ -124,3 +124,95 @@ function replaceMesh(MeshType, firstLoad, bones, poseData) {
 
 This `replaceMesh()` function is pretty simple it just delete the mesh and it's bones before placing again the same mesh with `placeMesh()`.
 
+<hr>
+
+`changeMesh()` is a function that is global and can be called in a react component. It's the function that will delete the mesh and replace it with the one that was clicked on in the react UI. It uses `placeMesh()` to place the new mesh onces the old mesh was deleted.
+
+```js
+window.changeMesh = function(bodyPart, part, isLeft, bones, poseData) {
+  window.partloaded = false;
+  var meshType;
+  var file;
+  var rotation;
+
+  switch (bodyPart) {
+    case "torso":
+      file = part.file;
+      rotation = undefined;
+      meshType = "Torso";
+      break;
+    case "head":
+      file = part.file;
+      rotation = part.rotation;
+      meshType = "Head";
+      break;
+    case "hand":
+      meshType = (isLeft) ? "HandL" : "HandR";
+      file = (isLeft) ? part.file[0] : part.file[1];
+      rotation = (isLeft) ? part.rotation[0] : part.rotation[1];
+      break;
+    case "arm":
+      meshType = (isLeft) ? "ArmL" : "ArmR";
+      file = (isLeft) ? part.file[0] : part.file[1];
+      rotation = (isLeft) ? part.rotation[0] : part.rotation[1];
+      break;
+    case "foot":
+      meshType = (isLeft) ?  "FootL" : "FootR";
+      file = (isLeft) ? part.file[0] : part.file[1];
+      rotation = (isLeft) ? part.rotation[0] : part.rotation[1];
+      break;
+    case "leg":
+      meshType = (isLeft) ?  "LegL" : "LegR";
+      file = (isLeft) ? part.file[0] : part.file[1];
+      rotation = (isLeft) ? part.rotation[0] : part.rotation[1];
+      break;
+    default:
+      meshType = undefined;
+  }
+
+  if (meshType) {
+    let parentAttachment = meshStaticInfo[meshType].parentAttachment;
+    let childAttachment = meshStaticInfo[meshType].childAttachment;
+    let currentMesh = group.getObjectByName(meshType);
+    let bonesToDelete = (meshType === "Torso") ? scene.getObjectByName("Torso_Hip") : group.getObjectByName(parentAttachment);
+
+    if (currentMesh) {
+      group.remove(currentMesh);
+      if (bonesToDelete.children) {
+        for (let i=0; i < bonesToDelete.children.length; i++) {
+          if (bonesToDelete.children[i] instanceof THREE.Bone){
+            bonesToDelete.remove(bonesToDelete.children[i]);
+          }
+        }
+      }
+      placeMesh(
+        file,
+        bodyPart,
+        meshType,
+        parentAttachment,
+        childAttachment,
+        rotation,
+        false,
+        true,
+        bones,
+        poseData
+      );
+    }
+  }
+  return true;
+}
+```
+
+This `changeMesh()` function translates the information from the react UI and converts it to information that is understood by the function `placeMesh()` and `replaceMesh()`.
+
+<hr>
+
+There are several other functions that are less important here and that will only mention. 
+
+The function `export()` exports the current configuration to an STL file. It also uses `save()`, `saveArrayBuffer()` and `SaveString()`.
+
+The function `selectedMesh()` is used to color a mesh when the category changes, it highlights the correct mesh.
+
+The function `loadPose()` is used when the user selects a new pose in the UI. I goes throw every bone on screen and fetches the orientation in the selected pose. 
+
+The function `placeStand()` is used when the stand is placed for the first time, it fetches the minimum value in the geometry of the character and will update the position of the character in order to glue the feet to the stand at all times. 
