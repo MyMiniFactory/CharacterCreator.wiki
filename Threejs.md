@@ -1,6 +1,6 @@
 I used Threejs to display all the 3D content and manipulate the meshes. Most of the work is done in `skeleton.js` so let's dive right into the code:
 
-The `init()` function is the function that is responsible of creating all the three.js environment. It builds the camera the renderer the controls, the lights and the floor. It also initiates a three.group() which will contain all the different meshes on screen.
+The `init()` function is the function that is responsible of creating all the three.js environment. It builds the *camera* the *renderer* the *orbit controls*, the *lights* and the *floor*. It also initiates a `THREE.group()` which will contain all the different meshes on screen (ie it helps me to manipulate the group of meshes instead of each mesh one by one). All the settings relative to the visual representation of the meshes can be found in this `init()` function.
 
 The variable `meshStaticInfo` is a variable which defines the important information on each mesh type like the parent and child attachements and the body part like so:
 
@@ -62,5 +62,12 @@ The variable `meshStaticInfo` is a variable which defines the important informat
 - bodyPart : {arm, head, hand, torso, leg, foot}
 - MeshType : {ArmR, ArmL, Head, HandR, HandL, LegR, LegL, FootR, FootL, Torso}
 
-The variable childrenList is the list of children for each each mesh
+The variable `childrenList` is the list of children for each each mesh (ex: `Torso: [ArmR, ArmL, Head, LegR, LegL]`).
+
+The variable `loadedMeshes` tells the app what meshes are loaded for each mesh type.
+
+<br>
+
+
+![result](img/skeleton.eps)
 
