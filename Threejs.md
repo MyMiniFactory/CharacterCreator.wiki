@@ -69,5 +69,5 @@ The variable `loadedMeshes` tells the app what meshes are loaded for each mesh t
 <br>
 
 
-![result](img/skeleton.eps)
+![result](img/skeleton.jpg)
 
