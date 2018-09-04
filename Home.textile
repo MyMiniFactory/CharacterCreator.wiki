@@ -1,10 +1,12 @@
-*Introduction*
+` -*+/*Introduction*
 [[Presentation of the project]]
 [[Choice of glb]]
 
 *Developer Guide*
 [[What does each file do?]]
-[[Threejs]]
+[[Initiating three.js]]
+[[Meshes and bones]]
+[[The basic functions]]
 [[React.js]]
 
 *Designer Guide*
