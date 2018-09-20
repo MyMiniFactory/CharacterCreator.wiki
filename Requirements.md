@@ -4,4 +4,6 @@ For the examples I will provide, I will be using Blender. You can find some refe
 
 A second requirement for printability reasons is the printability of the design that you are adding. If the part you are adding isn't printable then the all model won't be 3D printable. This means that the design you are adding needs to be composed of only one mesh (no intersecting faces) and the mesh mustn't contain any holes.
 
-To check your design MyMiniFactory has hosted a 3D file checker were you can upload your design as STL and check that the design is printable.
+To check your design MyMiniFactory has hosted a 3D file checker were you can upload your design as STL and check that the design is printable at the following address:
+
+![https://myminifactory.github.io/3DPrintingMeshRepair/](https://myminifactory.github.io/3DPrintingMeshRepair/)
