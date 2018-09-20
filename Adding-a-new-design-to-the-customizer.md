@@ -1,4 +1,4 @@
-I will do a few examples for you on Blender.
+I will do a few examples with you on Blender.
 
 ## Head example
 
@@ -29,3 +29,5 @@ You can also repair weight errors in the weight pain mode like so: (red means th
 
 
 Once all these steps have been done you can export the model using the GLTF exporter: [https://github.com/KhronosGroup/glTF-Blender-Exporter](https://github.com/KhronosGroup/glTF-Blender-Exporter)
+
+## Arm example

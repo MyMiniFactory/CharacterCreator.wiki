@@ -9,4 +9,8 @@
   * [The basic functions](./The-basic-functions)
   * [React](./React)
 * Designer Guide
-  
+  * [Requirements](./Requirements)
+  * [Adding a new design to the customizer](./Adding-a-new-design-to-the-customizer)
+  * [The export functionality](./The-export-functionality)
+
+* [Todo list](./Todo-list)

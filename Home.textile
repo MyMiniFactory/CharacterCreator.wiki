@@ -12,7 +12,7 @@
 *Designer Guide*
 [[Requirements]]
 [[Adding a new design to the customizer]]
-[[The export functionnality]]
+[[The export functionality]]
 
 [[Todo list]]
 
