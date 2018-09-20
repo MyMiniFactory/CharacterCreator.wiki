@@ -7,3 +7,6 @@
   * [Initiating threejs](./Initiating-threejs)
   * [Meshes and bones](./Meshes-and-bones)
   * [The basic functions](./The-basic-functions)
+  * [React](./React)
+* Designer Guide
+  
