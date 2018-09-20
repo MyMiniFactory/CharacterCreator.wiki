@@ -207,12 +207,16 @@ This `changeMesh()` function translates the information from the react UI and co
 
 <hr>
 
-There are several other functions that are less important here and that will only mention. 
+There are several other functions that are less important here and that will only mention: 
 
-The function `export()` exports the current configuration to an STL file. It also uses `save()`, `saveArrayBuffer()` and `SaveString()`.
+The (global) function `export()` exports the current configuration to an STL file. It also uses `save()`, `saveArrayBuffer()` and `SaveString()`.
 
-The function `selectedMesh()` is used to color a mesh when the category changes, it highlights the correct mesh.
+The (global) function `selectedMesh()` is used to color a mesh when the category changes, it highlights the correct mesh.
 
-The function `loadPose()` is used when the user selects a new pose in the UI. I goes throw every bone on screen and fetches the orientation in the selected pose. 
+The (global) function `loadPose()` is used when the user selects a new pose in the UI. I goes throw every bone on screen and fetches the orientation in the selected pose. 
 
-The function `placeStand()` is used when the stand is placed for the first time, it fetches the minimum value in the geometry of the character and will update the position of the character in order to glue the feet to the stand at all times. 
+The function `placeStand()` is used when the stand is placed for the first time, it fetches the minimum value in the geometry of the character and will update the position of the character in order to position the feet to the stand at all times. 
+
+The (global) function `changeStand()` is used when the user changes the stand with react. It removes the stand and places a new one at the correct position.
+
+The (global) function `loadDefaultMeshes()` is called when the UI is loaded and is called inside the ComponentDidMount of Selector.js. It basically loads all the defaults meshes on the screen.

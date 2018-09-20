@@ -7,7 +7,12 @@
 [[Initiating threejs]]
 [[Meshes and bones]]
 [[The basic functions]]
-[[React.js]]
+[[React]]
 
 *Designer Guide*
+[[Requirements]]
+[[Adding a new design to the customizer]]
+[[The export functionnality]]
+
+[[Todo list]]
 
