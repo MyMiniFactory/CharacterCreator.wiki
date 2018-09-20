@@ -6,4 +6,4 @@ A second requirement for printability reasons is the printability of the design 
 
 To check your design MyMiniFactory has hosted a 3D file checker were you can upload your design as STL and check that the design is printable at the following address:
 
-![https://myminifactory.github.io/3DPrintingMeshRepair/](https://myminifactory.github.io/3DPrintingMeshRepair/)
+[https://myminifactory.github.io/3DPrintingMeshRepair/](https://myminifactory.github.io/3DPrintingMeshRepair/)
