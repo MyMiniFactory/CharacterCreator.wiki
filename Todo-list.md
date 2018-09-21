@@ -8,5 +8,6 @@ Here's a list of things/improvements that can be done:
 * Changing the code in order to have a Conf file where the skeleton can be easily configured by the designer (parent/children tree and body part names)
 * Adding an interface to import glb directly into the customizer.
 * Figure out a way to import STL and do the rigging process directly inside threejs (this is possible bu quite technical)
+* Add a timeout to the upload to MyMiniFactory Posts
 * Add a shuffle button that will randomly choose a mesh for each body part
 * Work on a different version of this customizer with SCAD capabilities and then maybe join both customizer into a powerful customizer with both capabilities (why not?).
