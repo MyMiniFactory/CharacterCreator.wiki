@@ -1,1 +1,1 @@
-[William CLOT](https://github.com/williamclot) | 2018
+[MyMiniFactory](https://github.com/myminifactory) | 2018
